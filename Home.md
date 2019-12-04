@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://www.actian.com/analytic-database/vector-analytic-database/aws-logo/" align="center"/>
+<img src="images/aws-logo.png" align="center"/>
 </p>
 
 ## What Is Amazon EC2?
