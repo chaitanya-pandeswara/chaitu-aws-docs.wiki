@@ -1,5 +1,5 @@
 <p align="center">
-<img src="images/aws_logo.png" align="center"/>
+<img src="images/aws-logo.png" align="center"/>
 </p>
 
 ## What Is Amazon EC2?
